@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="roadmap-python cover">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BAE86"/>
+      <stop offset="100%" stop-color="#8FAE86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9BAE86" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#9BAE86" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="78%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#8FAE86" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#8FAE86" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#161615"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#9BAE86" fill="none" stroke-width="1.5">
+    <circle cx="980" cy="110" r="140"/><circle cx="980" cy="110" r="100"/>
+    <path d="M70 520h220M70 545h140"/>
+  </g>
+  <g transform="translate(600 320)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-220 40c60 0 60-120 140-120s80 120 160 120 80-120 150-120" stroke="url(#g1)" stroke-width="18" opacity=".25"/>
+  <path d="M-220 40c60 0 60-120 140-120s80 120 160 120 80-120 150-120" stroke="#9BAE86" stroke-width="5"/>
+  <path d="M-220 40c60 0 60-120 140-120s80 120 160 120 80-120 150-120" stroke="#8FAE86" stroke-width="2" stroke-dasharray="14 18" opacity=".8"/>
+  <circle cx="-220" cy="40" r="10" fill="#8FAE86"/><circle cx="230" cy="-80" r="10" fill="#9BAE86"/>
+  <path d="M230 -80l24-16M230 -80l24 16" stroke="#9BAE86" stroke-width="4"/>
+</g>
+<g fill="none" stroke="#8FAE86" stroke-width="2" opacity=".3"><path d="M170 470h120M170 500h70"/><circle cx="1020" cy="160" r="46"/></g>
+</svg>

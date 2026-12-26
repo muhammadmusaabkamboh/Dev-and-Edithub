@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="roadmap-dsa cover">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C2A16F"/>
+      <stop offset="100%" stop-color="#B7A07A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C2A16F" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#C2A16F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="78%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#B7A07A" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#B7A07A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#161615"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#C2A16F" fill="none" stroke-width="1.5">
+    <circle cx="980" cy="110" r="140"/><circle cx="980" cy="110" r="100"/>
+    <path d="M70 520h220M70 545h140"/>
+  </g>
+  <g transform="translate(600 300)" fill="none" stroke-width="3">
+  <path d="M0 0L-140 110M0 0L140 110M-140 110L-210 220M-140 110L-70 220M140 110L70 220M140 110L210 220" stroke="#B7A07A" opacity=".55"/>
+  <circle cx="0" cy="0" r="28" fill="#1a1917" stroke="#C2A16F"/>
+  <circle cx="-140" cy="110" r="24" fill="#1a1917" stroke="#C2A16F"/>
+  <circle cx="140" cy="110" r="24" fill="#1a1917" stroke="#C2A16F"/>
+  <circle cx="-210" cy="220" r="20" fill="#1a1917" stroke="#B7A07A"/>
+  <circle cx="-70" cy="220" r="20" fill="#1a1917" stroke="#B7A07A"/>
+  <circle cx="70" cy="220" r="20" fill="#1a1917" stroke="#B7A07A"/>
+  <circle cx="210" cy="220" r="20" fill="#1a1917" stroke="#B7A07A"/>
+</g>
+<g fill="none" stroke="#C2A16F" stroke-width="2" opacity=".25"><circle cx="180" cy="150" r="60"/><circle cx="1020" cy="470" r="44"/></g>
+</svg>

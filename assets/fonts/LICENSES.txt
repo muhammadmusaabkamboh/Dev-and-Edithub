@@ -1,0 +1,22 @@
+﻿Font licenses (self-hosted)
+===========================
+
+Bricolage Grotesque
+- Copyright 2022 The Bricolage Grotesque Project Authors
+- License: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/Bricolage+Grotesque
+- License text: https://openfontlicense.org
+
+Source Sans 3
+- Copyright 2010-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+- License: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/Source+Sans+3
+- License text: https://openfontlicense.org
+
+IBM Plex Mono
+- Copyright IBM Corp.
+- License: SIL Open Font License 1.1
+- Source: https://fonts.google.com/specimen/IBM+Plex+Mono
+- License text: https://openfontlicense.org
+
+The font files in this folder are used locally by the website. No external font service is required at runtime.

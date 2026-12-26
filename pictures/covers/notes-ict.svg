@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="notes-ict cover">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C2A16F"/>
+      <stop offset="100%" stop-color="#A8B89A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#C2A16F" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#C2A16F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="78%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#A8B89A" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#A8B89A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#161615"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#C2A16F" fill="none" stroke-width="1.5">
+    <circle cx="980" cy="110" r="140"/><circle cx="980" cy="110" r="100"/>
+    <path d="M70 520h220M70 545h140"/>
+  </g>
+  <g transform="translate(600 315)" fill="none" stroke-width="3">
+  <rect x="-120" y="-120" width="240" height="240" rx="22" stroke="#C2A16F" fill="url(#g1)" fill-opacity=".12"/>
+  <rect x="-60" y="-60" width="120" height="120" rx="12" stroke="#A8B89A" opacity=".8"/>
+  <path d="M-60-160v40M0-160v40M60-160v40M-60 120v40M0 120v40M60 120v40M-160-60h40M-160 0h40M-160 60h40M120-60h40M120 0h40M120 60h40" stroke="#C2A16F" opacity=".6"/>
+</g>
+</svg>

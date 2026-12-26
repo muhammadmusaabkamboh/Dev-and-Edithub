@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="roadmap-php cover">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B7A07A"/>
+      <stop offset="100%" stop-color="#9BAE86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#B7A07A" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#B7A07A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="78%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#9BAE86" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#9BAE86" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#161615"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#B7A07A" fill="none" stroke-width="1.5">
+    <circle cx="980" cy="110" r="140"/><circle cx="980" cy="110" r="100"/>
+    <path d="M70 520h220M70 545h140"/>
+  </g>
+  <g transform="translate(600 315)" fill="none" stroke-width="3">
+  <rect x="-140" y="-150" width="280" height="90" rx="16" stroke="#B7A07A" fill="url(#g1)" fill-opacity=".12"/>
+  <rect x="-140" y="-40" width="280" height="90" rx="16" stroke="#9BAE86" opacity=".8"/>
+  <rect x="-140" y="70" width="280" height="90" rx="16" stroke="#B7A07A" opacity=".7"/>
+  <circle cx="85" cy="-105" r="8" fill="#8FAE86"/><circle cx="110" cy="-105" r="8" fill="#B7A07A"/>
+  <circle cx="85" cy="5" r="8" fill="#8FAE86"/><circle cx="110" cy="5" r="8" fill="#B7A07A"/>
+  <circle cx="85" cy="115" r="8" fill="#8FAE86"/><circle cx="110" cy="115" r="8" fill="#9BAE86"/>
+  <path d="M-100 -105h90M-100 5h90M-100 115h90" stroke="#9BAE86" opacity=".5"/>
+  <path d="M140 0h100M240 0c40 0 40-70 80-70" stroke="#B7A07A" opacity=".45"/>
+</g>
+</svg>

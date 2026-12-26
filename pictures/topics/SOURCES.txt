@@ -1,0 +1,21 @@
+Topic photos â€” source attribution
+
+Downloaded from Unsplash (https://unsplash.com/license). Attribution is appreciated, not required.
+Images are stored locally so the site has no runtime dependency on a third-party image host.
+
+web-development.jpg -> https://unsplash.com/photos/photo-1547658719-da2b51169166
+java.jpg -> https://unsplash.com/photos/photo-1461749280684-dccba630e2f6
+python.jpg -> https://unsplash.com/photos/photo-1515879218367-8466d910aaa4
+javascript.jpg -> https://unsplash.com/photos/photo-1555066931-4365d14bab8c
+html-css.jpg -> https://unsplash.com/photos/photo-1517694712202-14dd9538aa97
+dsa.jpg -> https://unsplash.com/photos/photo-1526379095098-d400fd0bf935
+sql.jpg -> https://unsplash.com/photos/photo-1551288049-bebda4e38f71
+php.jpg -> https://unsplash.com/photos/photo-1558494949-ef010cbdcc31
+git-github.jpg -> https://unsplash.com/photos/photo-1517180102446-f3ece451e9d8
+notes-fundamentals.jpg -> https://unsplash.com/photos/photo-1522202176988-66273c2fd55f
+notes-oop.jpg -> https://unsplash.com/photos/photo-1555949963-aa79dcee981c
+notes-dsa.jpg -> https://unsplash.com/photos/photo-1526374965328-7f61d4dc18c5
+notes-web.jpg -> https://unsplash.com/photos/photo-1498050108023-c5249f4df085
+notes-ict.jpg -> https://unsplash.com/photos/photo-1518770660439-4636190af475
+notes-past-papers.jpg -> https://unsplash.com/photos/photo-1434030216411-0b793f4b4173
+dbms-notes.jpg -> https://unsplash.com/photos/photo-1488190211105-8b0e65b80b4e

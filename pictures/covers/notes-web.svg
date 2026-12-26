@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="notes-web cover">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BAE86"/>
+      <stop offset="100%" stop-color="#8FAE86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9BAE86" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#9BAE86" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="78%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#8FAE86" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#8FAE86" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#161615"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g opacity=".25" stroke="#9BAE86" fill="none" stroke-width="1.5">
+    <circle cx="980" cy="110" r="140"/><circle cx="980" cy="110" r="100"/>
+    <path d="M70 520h220M70 545h140"/>
+  </g>
+  <g transform="translate(600 315)" fill="none" stroke-width="3">
+  <circle cx="0" cy="0" r="150" stroke="#9BAE86" fill="url(#g1)" fill-opacity=".1"/>
+  <ellipse cx="0" cy="0" rx="70" ry="150" stroke="#8FAE86" opacity=".7"/>
+  <path d="M-150 0h300M-130 -70h260M-130 70h260" stroke="#8FAE86" opacity=".45"/>
+  <path d="M190-120l70 0 0 70-70 0z" stroke="#9BAE86" opacity=".45"/><path d="M205-95h40M205-75h25" stroke="#9BAE86" opacity=".45"/>
+</g>
+</svg>
