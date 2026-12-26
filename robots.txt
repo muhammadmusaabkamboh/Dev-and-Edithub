@@ -1,0 +1,8 @@
+﻿User-agent: *
+Allow: /
+
+# Blocked by .htaccess as well (defense in depth)
+Disallow: /_build/
+Disallow: /_original-backup/
+
+Sitemap: https://devhub.unaux.com/sitemap.xml
